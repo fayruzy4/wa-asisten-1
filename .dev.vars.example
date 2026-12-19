@@ -1,0 +1,6 @@
+WHATSAPP_TOKEN=isi_token_permanen_meta
+PHONE_NUMBER_ID=isi_phone_number_id
+VERIFY_TOKEN=bebas_buat_sendiri
+GEMINI_KEYS=key_satu,key_dua,key_tiga
+SUPABASE_URL=https://xxxx.supabase.co
+SUPABASE_KEY=isi_service_role_atau_secret_key
